@@ -18,7 +18,7 @@ export default function Header({ caseStudy = false, homeHref = "/" }) {
         {open ? <X size={23} /> : <Menu size={23} />}
       </button>
       <nav id="primary-navigation" className={`primary-nav ${open ? "is-open" : ""}`} aria-label="Primary navigation">
-        {[["Work", "projects"], ["About", "about"], ["Experience", "experience"]].map(([label, id]) => (
+        {[["Services", "services"], ["Work", "projects"], ["Research", "research"], ["About", "about"]].map(([label, id]) => (
           <a href={homeHref + "#" + id} key={label} onClick={() => setOpen(false)}>{label}<span className="nav-dot" /></a>
         ))}
         <a href={homeHref + "#contact"} className="nav-contact" onClick={() => setOpen(false)}>Let’s talk <ArrowUpRight size={17} /></a>

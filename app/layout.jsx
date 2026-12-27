@@ -7,8 +7,8 @@ const inter = localFont({ src: "./fonts/Inter.ttf", variable: "--font-inter", di
 const spaceGrotesk = localFont({ src: "./fonts/SpaceGrotesk.ttf", variable: "--font-display", display: "swap" });
 
 const siteUrl = "https://edward1503.github.io/portfolio/";
-const title = "Nguyễn Đôn Đức (Edward) | AI Researcher & Engineer";
-const description = "Portfolio of Nguyễn Đôn Đức (Edward), AI Researcher & Engineer specializing in RAG, LLM applications, adaptive learning, and quantitative research.";
+const title = "Nguyễn Đôn Đức (Edward) | Python Automation & AI Research";
+const description = "Explore freelance Python automation, document search and AWS data engineering by Nguyễn Đôn Đức, alongside AI retrieval benchmarks and published research on financial forecasting.";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

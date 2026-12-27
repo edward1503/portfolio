@@ -4,6 +4,10 @@ Portfolio of Nguyễn Đôn Đức (Edward), an AI researcher and engineer worki
 
 **Live site:** https://edward1503.github.io/portfolio/
 
+## Freelance and research inquiries
+
+The homepage pairs each service with a relevant example. Edit the public descriptions and email prompts in `lib/profile.js`. The service and research links open a draft in the visitor’s mail client. The site collects no form data. Keep private pricing rules and client information out of the static export.
+
 ## Design and content
 
 The redesigned site takes cues from Dennis Snellenberg’s personal presence and typography, Seán Halpin’s visual project gallery, and Rauno Freiberg’s restrained interactions. Charcoal, white, cobalt, and pastel project surfaces frame the original portrait and real project artifacts. Inter and Space Grotesk are self-hosted with their SIL Open Font License files in `app/fonts/`.

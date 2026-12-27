@@ -35,9 +35,15 @@ for (const { route, html } of pages) {
   assert(html.includes("<dialog"), route + ": preview enlargement available");
 }
 const home = pages[0].html;
-for (const id of ["projects", "about", "experience", "contact"]) assert(home.includes('id="' + id + '"'), "Home section " + id);
+for (const id of ["services", "projects", "about", "experience", "research", "contact"]) assert(home.includes('id="' + id + '"'), "Home section " + id);
 assert.equal((home.match(/class="work-card /g) || []).length, 3, "Three featured case studies");
 assert.equal((home.match(/class="exploration-card"/g) || []).length, 3, "Three supporting projects");
+assert.equal((home.match(/class="service-row"/g) || []).length, 3, "Three service offers");
+const drafts = [...home.matchAll(/href="mailto:[^"]+\?subject=([^"]+?)&amp;body=([^"]+)"/g)];
+assert.equal(new Set(drafts.map(m => decodeURIComponent(m[1]))).size, 4, "Distinct project and research email subjects");
+assert(drafts.every(m => decodeURIComponent(m[2]).includes("Hi Edward,")), "Email draft bodies");
+assert(home.includes("https://doi.org/10.1007/978-3-032-03751-0_8"), "Publication link");
+assert(home.includes("Cyclistic-Bike-Share-Data-Analysis"), "Data cleaning case study");
 assert(home.includes("7,405 test queries"), "Homepage benchmark context");
 assert(pages[2].html.includes("51.75%") && pages[2].html.includes("60.08%"), "Source-backed test result");
 assert(pages[2].html.includes("0.76s") && pages[2].html.includes("1.60s"), "Latency tradeoff retained");
